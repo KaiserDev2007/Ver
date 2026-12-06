@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionar libros | CAIDVA</title>
+    <link rel="stylesheet" href="../2-css/gestion-libros.css">
+</head>
+<body>
+    <header class="navbar">
+    
+           <a href="../1-fronted/panel-admin.html" class="brand">CAIDVA | Administración</a>
+            
+    
+        <nav>
+            <a href="../1-fronted/publicar-libro.html">Publicar</a>
+            <a class="active" href="../1-fronted/gestion-libros.html">Gestionar libros</a>
+            <a href="../1-fronted/docentes.html">Docentes</a>
+            <a href="../1-fronted/categorias.html">Categorías</a>
+        </nav>
+        <a class="logout" href="../4-backend/cerrar_sesion.php">Salir</a>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">BIBLIOTECA VIRTUAL</p>
+            <h1>Gestionar libros</h1>
+            <p>Consulta y administra los recursos de la biblioteca.</p>
+        </section>
+
+        <section class="panel">
+            <div class="filters">
+                <div class="field">
+                    <label for="buscar-libro">Buscar libro</label>
+                    <input type="search" id="buscar-libro"
+                        placeholder="Escribe el título o autor...">
+                </div>
+
+                <div class="field">
+                    <label for="filtro-estado">Estado</label>
+                    <select id="filtro-estado">
+                        <option value="">Todos los estados</option>
+                        <option value="publicado">Publicado</option>
+                        <option value="borrador">Borrador</option>
+                        <option value="procesando">Procesando</option>
+                        <option value="error">Error</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="filtro-formato">Formato</label>
+                    <select id="filtro-formato">
+                        <option value="">Todos los formatos</option>
+                        <option value="PDF">PDF</option>
+                        <option value="TXT">TXT</option>
+                        <option value="DOCX">DOCX</option>
+                        <option value="EPUB">EPUB</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="resultado-libros" class="result-count" aria-live="polite">
+                No hay libros cargados.
+            </p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Libro</th>
+                            <th>Autor</th>
+                            <th>Formato</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-libros">
+                        <tr>
+                            <td colspan="5" class="empty">
+                                No hay libros para mostrar.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../3-js/gestion-libros.js"></script>
+</body>
+</html>

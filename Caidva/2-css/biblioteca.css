@@ -1,0 +1,620 @@
+/* =====================================
+   CAIDVA - BIBLIOTECA VIRTUAL
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --azul: #1010A5;
+    --azul-oscuro: #08087D;
+    --celeste: #69C9DC;
+    --celeste-claro: #EAF8FB;
+    --fondo: #F7FCFD;
+    --blanco: #ffffff;
+    --texto: #302b38;
+    --texto-secundario: #5f5968;
+    --borde: #B8E5ED;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    background: var(--fondo);
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+/* BARRA SUPERIOR */
+
+.navbar {
+    min-height: 76px;
+    background: var(--blanco);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    border-bottom: 1px solid var(--borde);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    position: relative;
+    z-index: 100;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+.nav-description {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    border-left: 1px solid var(--borde);
+    padding-left: 20px;
+}
+
+/* PERFIL */
+
+.nav-right {
+    position: relative;
+}
+
+.profile-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 5px 8px;
+    color: var(--texto);
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.profile-button:hover {
+    background: var(--celeste-claro);
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    background: var(--celeste-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--azul);
+    overflow: hidden;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-menu {
+    display: none;
+    position: absolute;
+    top: 125%;
+    right: 0;
+    width: 220px;
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    padding: 10px;
+    z-index: 1000;
+}
+
+.profile-menu.active {
+    display: block;
+}
+
+.profile-menu a,
+.profile-menu button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    color: var(--azul);
+    text-decoration: none;
+    background: none;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    text-align: left;
+}
+
+.profile-menu a:hover,
+.profile-menu button:hover {
+    background: var(--celeste-claro);
+}
+
+.profile-menu hr {
+    border: none;
+    border-top: 1px solid var(--borde);
+    margin: 5px 0;
+}
+
+.profile-menu button {
+    color: #a51f3c;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.library-container {
+    max-width: 1250px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.library-heading {
+    margin-bottom: 30px;
+}
+
+.section-label {
+    color: var(--azul);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.library-heading h1 {
+    font-size: 32px;
+    margin: 8px 0;
+    color: var(--texto);
+}
+
+.library-heading p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+/* BUSCADOR */
+
+.search-section {
+    background: var(--blanco);
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+    margin-bottom: 35px;
+}
+
+.search-label {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F7FCFD;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.search-box:focus-within {
+    border-color: var(--celeste);
+    box-shadow: 0 0 0 3px rgba(105,201,220,0.18);
+}
+
+.search-box > i {
+    color: var(--azul);
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: var(--texto);
+}
+
+#limpiar-busqueda {
+    border: none;
+    background: none;
+    color: var(--texto-secundario);
+    cursor: pointer;
+    font-size: 16px;
+    padding: 6px;
+}
+
+/* CATÁLOGO */
+
+.catalog-section {
+    margin-bottom: 50px;
+}
+
+.catalog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.catalog-header h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.catalog-header p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.results-count {
+    color: var(--azul);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* DISTRIBUCIÓN */
+
+.catalog-layout {
+    display: grid;
+    grid-template-columns: 245px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* FILTROS */
+
+.filters {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.filter-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.filter-heading h3 {
+    font-size: 17px;
+}
+
+.filter-heading h3 i {
+    color: var(--azul);
+    margin-right: 7px;
+}
+
+.filter-heading button {
+    background: none;
+    border: none;
+    color: var(--azul);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.filter-group {
+    margin-bottom: 22px;
+}
+
+.filter-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--borde);
+    border-radius: 7px;
+    background: white;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.filter-note {
+    display: flex;
+    gap: 10px;
+    background: var(--celeste-claro);
+    color: var(--azul-oscuro);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.filter-note i {
+    margin-top: 2px;
+}
+
+/* RESULTADOS */
+
+.results-container {
+    min-width: 0;
+}
+
+.results-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: var(--texto-secundario);
+}
+
+.sort-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sort-box select {
+    padding: 7px 10px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    background: white;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+/* LIBROS */
+
+.book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.book-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 17px;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.book-card:hover {
+    border-color: var(--celeste);
+    box-shadow: 0 4px 15px rgba(16,16,165,0.07);
+}
+
+.book-cover {
+    width: 105px;
+    min-width: 105px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: var(--celeste-claro);
+    border: 1px solid var(--borde);
+}
+
+.book-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-info h3 {
+    font-size: 17px;
+    color: var(--texto);
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.book-info p {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    margin-bottom: 5px;
+}
+
+.book-info .book-format {
+    display: inline-block;
+    color: var(--azul-oscuro);
+    background: var(--celeste-claro);
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.book-category {
+    font-size: 13px;
+    color: var(--texto-secundario);
+    margin-top: 7px;
+}
+
+.book-actions {
+    display: flex;
+    align-items: center;
+}
+
+.btn-leer {
+    background: var(--azul);
+    color: white;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.btn-leer:hover {
+    background: var(--azul-oscuro);
+}
+
+/* MENSAJES */
+
+.loading-message,
+.empty-message,
+.error-message {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid var(--borde);
+    text-align: center;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+.empty-message i,
+.error-message i {
+    display: block;
+    font-size: 30px;
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.error-message {
+    color: #a51f3c;
+}
+
+/* ACCESIBILIDAD Y TECLADO */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #087b9b;
+    outline-offset: 3px;
+}
+
+.profile-button:focus-visible,
+.profile-menu a:focus-visible,
+.profile-menu button:focus-visible {
+    outline: 3px solid #087b9b;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .catalog-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .filter-heading {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
+    .filter-note {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 12px 5%;
+    }
+
+    .nav-description {
+        display: none;
+    }
+
+    .library-container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .library-heading h1 {
+        font-size: 26px;
+    }
+
+    .catalog-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .filters {
+        display: block;
+    }
+
+    .filter-heading {
+        margin-bottom: 20px;
+    }
+
+    .book-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 13px;
+        padding: 13px;
+    }
+
+    .book-cover {
+        width: 85px;
+        min-width: 85px;
+        height: 115px;
+    }
+
+    .book-info {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .book-info h3 {
+        font-size: 15px;
+    }
+
+    .book-actions {
+        width: 100%;
+    }
+
+    .btn-leer {
+        width: 100%;
+    }
+
+    .results-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

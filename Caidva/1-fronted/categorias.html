@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías | CAIDVA</title>
+    <link rel="stylesheet" href="../2-css/categorias.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="marca">
+            <a href="../1-fronted/panel-admin.html" class="brand">CAIDVA | Administración</a>
+        
+        </div>
+        <nav>
+            <a href="../1-fronted/publicar-libro.html">Publicar</a>
+            <a href="../1-fronted/gestion-libros.html">Gestionar libros</a>
+            <a href="../1-fronted/docentes.html">Docentes</a>
+            <a class="active" href="../1-fronted/categorias.html">Categorías</a>
+        </nav>
+        <a class="logout" href="../4-backend/cerrar_sesion_administrador.php">Salir</a>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">BIBLIOTECA VIRTUAL</p>
+            <h1>Administrar categorías</h1>
+            <p>Organiza los libros de la biblioteca por áreas de conocimiento.</p>
+        </section>
+
+        <section class="panel">
+            <div class="category-form">
+                <h2>Agregar categoría</h2>
+
+                <form id="form-categoria">
+                    <div class="field">
+                        <label for="nombre-categoria">Nombre de la categoría</label>
+                        <input type="text" id="nombre-categoria"
+                            name="nombre_categoria"
+                            placeholder="Ej. Ciencias Naturales"
+                            maxlength="100" required>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Agregar categoría
+                    </button>
+                </form>
+
+                <p id="mensaje-categoria" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="category-section">
+                <h2>Categorías existentes</h2>
+
+                <label for="buscar-categoria">Buscar categoría</label>
+                <input type="search" id="buscar-categoria"
+                    placeholder="Escribe el nombre de una categoría...">
+
+                <p id="resultado-categorias" aria-live="polite"></p>
+
+                <ul id="lista-categorias">
+                    <li class="empty">No hay categorías para mostrar.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="../3-js/categorias.js"></script>
+</body>
+</html>

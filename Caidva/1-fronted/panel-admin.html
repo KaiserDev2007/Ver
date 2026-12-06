@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CAIDVA | Panel Administrativo</title>
+
+    <link rel="stylesheet" href="../2-css/panel-admin.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="navbar">
+
+        <div class="marca">
+            <a href="../1-fronted/panel-admin.html" class="brand">
+    <img src="../1-fronted/imagen/logobiblio.png" alt="Logo de CAIDVA"></a>
+            <span>Biblioteca virtual accesible</span>
+        </div>
+
+        <div class="perfil">
+            <span>Administrador</span>
+
+            <i class="fa-solid fa-user-shield"></i>
+
+            <a href="../4-backend/cerrar_sesión.php"
+               aria-label="Cerrar sesión"
+               title="Cerrar sesión">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </a>
+        </div>
+
+    </header>
+
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <section class="bienvenida">
+
+            <span class="etiqueta">
+                ESPACIO EDUCATIVO DIGITAL
+            </span>
+
+            <h2>Panel de administración</h2>
+
+            <p>
+                Gestiona los recursos educativos y administra
+                el contenido de la biblioteca virtual.
+            </p>
+
+        </section>
+
+
+        <!-- ESTADÍSTICAS -->
+        <section class="estadisticas">
+
+            <article class="estadistica">
+
+                <div class="estadistica-icono">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div>
+                    <p>Libros publicados</p>
+                    <h3 id="total-libros">--</h3>
+                </div>
+
+            </article>
+
+
+            <article class="estadistica">
+
+                <div class="estadistica-icono">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+
+                <div>
+                    <p>Docentes registrados</p>
+                    <h3 id="total-docentes">--</h3>
+                </div>
+
+            </article>
+
+
+            <article class="estadistica">
+
+                <div class="estadistica-icono">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <div>
+                    <p>Categorías</p>
+                    <h3 id="total-categorias">--</h3>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- GESTIÓN -->
+        <section class="gestion">
+
+            <div class="titulo-seccion">
+                <div>
+                    <h2>Administración de la biblioteca</h2>
+                    <p>Selecciona la tarea que deseas realizar.</p>
+                </div>
+            </div>
+
+
+            <div class="tarjetas">
+
+
+                <!-- PUBLICAR LIBRO -->
+                <article class="tarjeta">
+
+                    <div class="icono">
+                        <i class="fa-solid fa-file-circle-plus"></i>
+                    </div>
+
+                    <h3>Publicar libros</h3>
+
+                    <p>
+                        Incorpora nuevos libros y recursos educativos
+                        a la biblioteca virtual.
+                    </p>
+
+                    <a href="../1-fronted/publicar-libro.html">
+                        Agregar libro
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <!-- GESTIONAR LIBROS -->
+                <article class="tarjeta">
+
+                    <div class="icono">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+
+                    <h3>Gestionar libros</h3>
+
+                    <p>
+                        Consulta, edita y administra los libros
+                        que ya están publicados.
+                    </p>
+
+                    <a href="../1-fronted/gestion-libros.html">
+                        Administrar libros
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORÍAS -->
+                <article class="tarjeta">
+
+                    <div class="icono">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+
+                    <h3>Categorías</h3>
+
+                    <p>
+                        Organiza los recursos educativos
+                        por materias y categorías.
+                    </p>
+
+                    <a href="../1-fronted/categorias.html">
+                        Gestionar categorías
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <!-- DOCENTES -->
+                <article class="tarjeta">
+
+                    <div class="icono">
+                        <i class="fa-solid fa-user-group"></i>
+                    </div>
+
+                    <h3>Docentes</h3>
+
+                    <p>
+                        Registra, consulta y administra
+                        las cuentas de los docentes.
+                    </p>
+
+                    <a href="../1-fronted/docentes.html">
+                        Gestionar docentes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCESO A LA BIBLIOTECA -->
+        <section class="acceso-biblioteca">
+
+            <div>
+                <h3>Biblioteca virtual</h3>
+
+                <p>
+                    Consulta cómo se visualizan los recursos
+                    desde el acceso de los docentes.
+                </p>
+            </div>
+
+            <a href="../1-fronted/biblioteca.html">
+                Ver biblioteca
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+
+        <footer>
+            CAIDVA | Biblioteca Virtual Accesible
+        </footer>
+
+    </main>
+<script src="../3-js/panel-admin.js"></script>
+</body>
+</html>

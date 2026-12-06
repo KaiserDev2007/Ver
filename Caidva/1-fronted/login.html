@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../2-css/login.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="forms-container">
+            <div class="forms" id="forms">
+                <form id="sign-in">
+                 <h2>Iniciar Sesion</h2>   
+                 <p>¿Aun no tienes una cuenta? <a href="#" id="link-sign-in">Registrarse</a></p>
+                 <div class="input-container">
+                    <label for="email">Ingresar Email</label>
+                    <input id="email-login" type="email" placeholder="you@example.com" required>
+            </div>
+                 <div class="input-container">
+                    <div class="forget">
+                    <label for="Contraseña">Contraseña</label>
+                    <a href="#" >Olvidaste tu Contraseña?</a>
+                    </div>
+                    <input id="password-login" type="password" placeholder="Ingresa 5 caracteres o mas" required>
+            </div>
+            <div class="Recuerdame">
+                <input type="checkbox" id="checkbox">
+                <label for="checkbox">Recordar</label>
+                </div>
+                <button type="submit">Iniciar Sesion</button>
+                <div class="line-width-text">
+                    <span> Ingresar con</span>
+                </div>
+                <div class="other-login">
+                    <a href="#" class="google">
+                        <img src="./imagen/gm.png" alt="">
+                        <span>Google</span>
+                          </a>
+                        <a href="#" class="facebook">
+                            <img src="./imagen/fb.png" alt="">
+                            <span>Facebook</span>
+                    </a>
+                </div>
+               </form>
+
+               <form action="" id="sign-up">
+                 <h2>Registrarse</h2>   
+                 <p>¿Ya estas registrado? <a href="#" id="link-sign-up">Iniciar Sesion</a></p>
+                 <div class="input-container">
+    <label for="cedula-registro">Cédula</label>
+    <input id="cedula-registro" type="text"
+           placeholder="Ingresa tu cédula" required>
+</div>
+
+<div class="input-container">
+    <label for="nombre-registro">Nombre</label>
+    <input id="nombre-registro" type="text"
+           placeholder="Tu nombre" required>
+</div>
+
+<div class="input-container">
+    <label for="apellido-registro">Apellido</label>
+    <input id="apellido-registro" type="text"
+           placeholder="Tu apellido" required>
+</div>
+
+<div class="input-container">
+                    <label for="Nombre">Nombre de Usuario</label>
+                    <input id="Nombre" type="text" placeholder="tu nombre" required>
+            </div>
+            <div class="input-container">
+                    <label for="email-registro">Ingresar Email</label>
+                    <input id="email-registro" type="email" placeholder="you@example.com" required>
+            </div>
+                 <div class="input-container">
+                    <label for="Contraseña-registro">Contraseña</label>
+                    <input id="password-registro" type="password" placeholder="Ingresa 5 caracteres o mas" required>
+            </div>
+                <button class="btn-register" type="submit">Registrar </button>
+            
+               </form>
+        </div>
+      </div>
+        <div class="banner">
+            
+            <section>
+                <h1>Bienvenido a <span>CAIDVA</span> </h1>
+                <p>Biblioteca Digital</p>
+                <img src="./imagen/banner.png" alt="">
+                
+            </section>
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+    </div>
+    <div class="sidebar" id="sidebar">
+        <div class="sign" id="btn-sign-in">
+            <img src="./imagen/ini.png" alt="">
+            <span>Cuenta</span>
+        </div>
+        <div class="sign" id="btn-sign-up">
+            <img src="./imagen/reg.png" alt="">
+            <span>Registrarse</span>
+            
+        </div>
+    </div>
+    <script src="../3-js/login.js"></script>
+    <script src="../3-js/autenticacion.js"></script>
+</body>
+</html>

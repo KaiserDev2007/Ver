@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración - CAIDVA</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="stylesheet" href="../2-css/configuracion.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- MENÚ LATERAL -->
+
+    <aside class="leftbox">
+
+        <div class="marca">
+            <h2>CAIDVA</h2>
+            <span>Configuración</span>
+        </div>
+
+        <nav aria-label="Menú de configuración">
+
+            <a href="#perfil"
+               class="active"
+               aria-label="Información personal"
+               aria-current="page"
+               title="Información personal">
+                <i class="fa fa-user" aria-hidden="true"></i>
+            </a>
+
+            <a href="#accesibilidad"
+               aria-label="Accesibilidad y lectura"
+               title="Accesibilidad y lectura">
+                <i class="fa fa-universal-access" aria-hidden="true"></i>
+            </a>
+
+            <a href="#voz"
+               aria-label="Lectura por voz"
+               title="Lectura por voz">
+                <i class="fa fa-volume-high" aria-hidden="true"></i>
+            </a>
+
+            <a href="#visual"
+               aria-label="Preferencias visuales"
+               title="Preferencias visuales">
+                <i class="fa fa-eye" aria-hidden="true"></i>
+            </a>
+
+        </nav>
+
+        <div class="menu-inferior">
+            <i class="fa fa-book-open" aria-hidden="true"></i>
+            <span>Biblioteca Virtual</span>
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="rightbox">
+
+        <!-- ==================================
+             INFORMACIÓN PERSONAL
+        ================================== -->
+
+        <section class="config-seccion active" id="perfil">
+
+            <div class="encabezado">
+                <span class="etiqueta">MI CUENTA</span>
+                <h1>Información personal</h1>
+                <p>Administra los datos de tu perfil docente.</p>
+            </div>
+
+            <div class="tarjeta perfil-card">
+
+                <!-- FOTO DE PERFIL -->
+
+                <div class="foto-contenedor">
+
+                    <div class="foto-placeholder">
+
+                        <i class="fa fa-user" aria-hidden="true"></i>
+
+                        <img id="imagen-perfil"
+                             alt="Fotografía de perfil del usuario"
+                             hidden>
+
+                    </div>
+
+                    <div class="foto-acciones">
+
+                        <h3>Foto de perfil</h3>
+
+                        <p>Selecciona una imagen para personalizar tu cuenta.</p>
+
+                        <input type="file"
+                               id="foto"
+                               accept="image/*"
+                               aria-label="Seleccionar fotografía de perfil">
+
+                        <label for="foto" class="boton-secundario">
+                            <i class="fa fa-camera" aria-hidden="true"></i>
+                            Seleccionar foto
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="separador"></div>
+
+                <!-- DATOS PERSONALES -->
+
+                <h2 class="subtitulo-perfil">Datos personales</h2>
+
+                <div class="campo-perfil">
+
+                    <label>Cédula de identidad</label>
+
+                    <div class="dato-informativo" id="cedula">
+                        V-32166508
+                    </div>
+
+                </div>
+
+                <div class="campo-perfil">
+
+                    <label>Nombres</label>
+
+                    <div class="dato-informativo" id="nombres">
+                        María Fernanda
+                    </div>
+
+                </div>
+
+                <div class="campo-perfil">
+
+                    <label>Apellidos</label>
+
+                    <div class="dato-informativo" id="apellidos">
+                        Pérez González
+                    </div>
+
+                </div>
+
+                <div class="separador"></div>
+
+                <!-- DATOS DE ACCESO -->
+
+                <h2 class="subtitulo-perfil">Datos de acceso</h2>
+
+                <!-- NOMBRE DE USUARIO -->
+
+                <div class="campo-perfil">
+
+                    <label for="usuario-actual">Nombre de usuario</label>
+
+                    <div class="dato-informativo" id="usuario-actual">
+                        v32166508
+                    </div>
+
+                    <button type="button"
+                            class="boton-secundario"
+                            id="cambiar-usuario"
+                            aria-expanded="false"
+                            aria-controls="form-usuario">
+
+                        <i class="fa fa-user-edit" aria-hidden="true"></i>
+
+                        Cambiar nombre de usuario
+
+                    </button>
+
+                    <div class="form-edicion"
+                         id="form-usuario"
+                         hidden>
+
+                        <div class="campo-perfil">
+
+                            <label for="nuevo-usuario">
+                                Escribe tu nuevo nombre de usuario
+                            </label>
+
+                            <input type="text"
+                                   id="nuevo-usuario"
+                                   autocomplete="username">
+
+                        </div>
+
+                        <button type="button"
+                                class="boton-principal"
+                                id="guardar-usuario">
+
+                            <i class="fa fa-save" aria-hidden="true"></i>
+
+                            Guardar nuevo nombre de usuario
+
+                        </button>
+
+                        <button type="button"
+                                class="boton-cancelar"
+                                id="cancelar-usuario">
+
+                            Cancelar cambio de nombre de usuario
+
+                        </button>
+
+                        <p id="mensaje-usuario"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                </div>
+
+                <!-- CORREO ELECTRÓNICO -->
+
+                <div class="campo-perfil">
+
+                    <label for="correo-actual">Correo electrónico</label>
+
+                    <div class="dato-informativo" id="correo-actual">
+                        ejemplo@correo.com
+                    </div>
+
+                    <button type="button"
+                            class="boton-secundario"
+                            id="cambiar-correo"
+                            aria-expanded="false"
+                            aria-controls="form-correo">
+
+                        <i class="fa fa-envelope" aria-hidden="true"></i>
+
+                        Cambiar correo electrónico
+
+                    </button>
+
+                    <div class="form-edicion"
+                         id="form-correo"
+                         hidden>
+
+                        <div class="campo-perfil">
+
+                            <label for="nuevo-correo">
+                                Escribe tu nuevo correo electrónico
+                            </label>
+
+                            <input type="email"
+                                   id="nuevo-correo"
+                                   autocomplete="email">
+
+                        </div>
+
+                        <button type="button"
+                                class="boton-principal"
+                                id="guardar-correo">
+
+                            <i class="fa fa-save" aria-hidden="true"></i>
+
+                            Guardar nuevo correo electrónico
+
+                        </button>
+
+                        <button type="button"
+                                class="boton-cancelar"
+                                id="cancelar-correo">
+
+                            Cancelar cambio de correo electrónico
+
+                        </button>
+
+                        <p id="mensaje-correo"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTRASEÑA -->
+
+                <div class="campo-perfil">
+
+                    <label>Contraseña</label>
+
+                    <div class="dato-informativo">
+                        <span aria-label="Contraseña oculta">
+                            ••••••••••
+                        </span>
+                    </div>
+
+                    <button type="button"
+                            class="boton-secundario"
+                            id="cambiar-password"
+                            aria-expanded="false"
+                            aria-controls="form-password">
+
+                        <i class="fa fa-lock" aria-hidden="true"></i>
+
+                        Cambiar contraseña
+
+                    </button>
+
+                    <div class="form-edicion"
+                         id="form-password"
+                         hidden>
+
+                        <div class="campo-perfil">
+
+                            <label for="password-actual">
+                                Escribe tu contraseña actual
+                            </label>
+
+                            <input type="password"
+                                   id="password-actual"
+                                   autocomplete="current-password">
+
+                        </div>
+
+                        <div class="campo-perfil">
+
+                            <label for="password-nueva">
+                                Escribe tu nueva contraseña
+                            </label>
+
+                            <input type="password"
+                                   id="password-nueva"
+                                   autocomplete="new-password">
+
+                        </div>
+
+                        <div class="campo-perfil">
+
+                            <label for="password-confirmar">
+                                Confirma tu nueva contraseña
+                            </label>
+
+                            <input type="password"
+                                   id="password-confirmar"
+                                   autocomplete="new-password">
+
+                        </div>
+
+                        <button type="button"
+                                class="boton-principal"
+                                id="guardar-password">
+
+                            <i class="fa fa-save" aria-hidden="true"></i>
+
+                            Guardar nueva contraseña
+
+                        </button>
+
+                        <button type="button"
+                                class="boton-cancelar"
+                                id="cancelar-password">
+
+                            Cancelar cambio de contraseña
+
+                        </button>
+
+                        <p id="mensaje-password"
+                           role="status"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                </div>
+
+                <p class="mensaje"
+                   id="mensaje-perfil"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================
+             ACCESIBILIDAD Y LECTURA
+        ================================== -->
+
+        <section class="config-seccion" id="accesibilidad">
+
+            <div class="encabezado">
+
+                <span class="etiqueta">PERSONALIZACIÓN</span>
+
+                <h1>Accesibilidad y lectura</h1>
+
+                <p>Adapta la lectura a tus necesidades.</p>
+
+            </div>
+
+            <div class="tarjeta">
+
+                <div class="campo-control">
+
+                    <label for="tipo-fuente">Tipo de fuente</label>
+
+                    <select id="tipo-fuente"
+                            aria-label="Seleccionar tipo de fuente">
+
+                        <option value="Arial, sans-serif">Arial</option>
+                        <option value="Verdana, sans-serif">Verdana</option>
+                        <option value="Georgia, serif">Georgia</option>
+                        <option value="Tahoma, sans-serif">Tahoma</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="tamano-texto">Tamaño del texto</label>
+
+                    <select id="tamano-texto"
+                            aria-label="Seleccionar tamaño del texto">
+
+                        <option value="16">Normal</option>
+                        <option value="18">Grande</option>
+                        <option value="22">Muy grande</option>
+                        <option value="26">Extra grande</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="contraste">Contraste de lectura</label>
+
+                    <select id="contraste"
+                            aria-label="Seleccionar contraste de lectura">
+
+                        <option value="normal">Normal</option>
+                        <option value="alto">Alto contraste</option>
+                        <option value="oscuro">Oscuro</option>
+                        <option value="amarillo">Fondo amarillo y texto negro</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="fondo-lectura">Fondo de lectura</label>
+
+                    <select id="fondo-lectura"
+                            aria-label="Seleccionar fondo de lectura">
+
+                        <option value="blanco">Blanco</option>
+                        <option value="claro">Azul claro</option>
+                        <option value="crema">Crema</option>
+
+                    </select>
+
+                </div>
+
+                <!-- VISTA PREVIA -->
+
+                <div class="vista-previa" id="vista-previa">
+
+                    <span>VISTA PREVIA DE LECTURA</span>
+
+                    <p>
+                        Este es un ejemplo de cómo se visualizarán
+                        los textos de la biblioteca virtual.
+                    </p>
+
+                </div>
+
+                <button type="button"
+                        class="boton-principal"
+                        id="guardar-accesibilidad"
+                        aria-label="Guardar preferencias de accesibilidad">
+
+                    <i class="fa fa-save" aria-hidden="true"></i>
+
+                    Guardar preferencias
+
+                </button>
+
+                <p class="mensaje"
+                   id="mensaje-accesibilidad"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================
+             LECTURA POR VOZ
+        ================================== -->
+
+        <section class="config-seccion" id="voz">
+
+            <div class="encabezado">
+
+                <span class="etiqueta">EXPERIENCIA AUDITIVA</span>
+
+                <h1>Lectura por voz</h1>
+
+                <p>Personaliza cómo se reproducen los textos.</p>
+
+            </div>
+
+            <div class="tarjeta">
+
+                <div class="campo-control">
+
+                    <label for="idioma-voz">Idioma de voz</label>
+
+                    <select id="idioma-voz"
+                            aria-label="Seleccionar idioma de voz">
+
+                        <option value="es-ES">Español (España)</option>
+                        <option value="es-MX">Español (México)</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="tipo-voz">Tipo de voz</label>
+
+                    <select id="tipo-voz"
+                            aria-label="Seleccionar tipo de voz">
+
+                        <option value="">Voz predeterminada</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="velocidad-voz">Velocidad de lectura</label>
+
+                    <select id="velocidad-voz"
+                            aria-label="Seleccionar velocidad de lectura">
+
+                        <option value="0.7">Lenta</option>
+                        <option value="0.85">Un poco lenta</option>
+                        <option value="1" selected>Normal</option>
+                        <option value="1.2">Rápida</option>
+                        <option value="1.5">Muy rápida</option>
+
+                    </select>
+
+                </div>
+
+                <div class="campo-control">
+
+                    <label for="volumen-voz">Volumen</label>
+
+                    <div class="control-volumen">
+
+                        <i class="fa fa-volume-low" aria-hidden="true"></i>
+
+                        <input type="range"
+                               id="volumen-voz"
+                               min="0"
+                               max="100"
+                               value="100"
+                               aria-label="Volumen de lectura por voz"
+                               aria-valuetext="100 por ciento">
+
+                        <i class="fa fa-volume-high" aria-hidden="true"></i>
+
+                        <span id="valor-volumen"
+                              aria-live="polite">100%</span>
+
+                    </div>
+
+                </div>
+
+                <div class="prueba-voz">
+
+                    <button type="button"
+                            class="boton-principal"
+                            id="probar-voz"
+                            aria-label="Probar lectura por voz">
+
+                        <i class="fa fa-play" aria-hidden="true"></i>
+
+                        Probar lectura
+
+                    </button>
+
+                    <button type="button"
+                            class="boton-secundario"
+                            id="detener-voz"
+                            aria-label="Detener lectura por voz">
+
+                        <i class="fa fa-stop" aria-hidden="true"></i>
+
+                        Detener
+
+                    </button>
+
+                </div>
+
+                <button type="button"
+                        class="boton-principal"
+                        id="guardar-voz"
+                        aria-label="Guardar preferencias de lectura por voz">
+
+                    <i class="fa fa-save" aria-hidden="true"></i>
+
+                    Guardar preferencias
+
+                </button>
+
+                <p class="mensaje"
+                   id="mensaje-voz"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================
+     PREFERENCIAS VISUALES
+================================== -->
+
+<section class="config-seccion" id="visual">
+
+    <div class="encabezado">
+        <span class="etiqueta">APARIENCIA</span>
+        <h1>Preferencias visuales</h1>
+        <p>Personaliza la apariencia de la plataforma.</p>
+    </div>
+
+    <div class="tarjeta">
+
+        <div class="campo-control">
+            <label for="tema">Tema de la plataforma</label>
+            <select id="tema" aria-label="Seleccionar tema de plataforma">
+                <option value="claro">Claro</option>
+                <option value="oscuro">Oscuro</option>
+            </select>
+        </div>
+
+        <div class="campo-control">
+            <label for="color-fondo">Color de fondo</label>
+            <select id="color-fondo" aria-label="Seleccionar color de fondo">
+                <option value="blanco">Blanco</option>
+                <option value="azul">Azul claro</option>
+                <option value="crema">Crema</option>
+            </select>
+        </div>
+
+        <div class="campo-control">
+            <label for="color-texto">Color del texto</label>
+            <select id="color-texto" aria-label="Seleccionar color del texto">
+                <option value="negro">Negro</option>
+                <option value="azul">Azul oscuro</option>
+                <option value="blanco">Blanco</option>
+            </select>
+        </div>
+
+        <div class="campo-control">
+            <label for="animaciones">Animaciones</label>
+            <select id="animaciones" aria-label="Activar o desactivar animaciones">
+                <option value="activadas">Activadas</option>
+                <option value="desactivadas">Desactivadas</option>
+            </select>
+        </div>
+
+        <button type="button"
+                class="boton-principal"
+                id="guardar-visual"
+                aria-label="Guardar preferencias visuales">
+            <i class="fa fa-save" aria-hidden="true"></i>
+            Guardar preferencias
+        </button>
+
+        <p class="mensaje"
+           id="mensaje-visual"
+           role="status"
+           aria-live="polite"></p>
+
+    </div>
+
+</section>
+</div> 
+    </main> 
+</div> 
+
+<script src="../3-js/configuracion.js"></script>
+
+</body>
+</html>

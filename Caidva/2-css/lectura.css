@@ -1,0 +1,96 @@
+/* Enlace para saltar directo al contenido con teclado */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: #111827;
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  outline: 3px solid #facc15;
+  outline-offset: 2px;
+}
+
+/* Indicador de foco visible para navegación por teclado */
+:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
+
+button,
+a {
+  min-height: 40px;
+}
+
+/* Lectura clara y tamaño legible por defecto */
+#cuerpo-lectura p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Párrafo que se está leyendo actualmente (apoyo para baja visión) */
+.parrafo-activo {
+  background-color: #fef08a;
+  color: #111827;
+  border-left: 5px solid #1d4ed8;
+  font-weight: 600;
+}
+
+/* Región de estado accesible */
+#estado-accesibilidad {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+}
+
+body.alto-contraste {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.alto-contraste header,
+body.alto-contraste main,
+body.alto-contraste section,
+body.alto-contraste article,
+body.alto-contraste nav {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body.alto-contraste a {
+  color: #fde047;
+}
+
+body.alto-contraste button {
+  background-color: #111111;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+body.alto-contraste button:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.alto-contraste :focus-visible {
+  outline: 3px solid #fde047;
+  outline-offset: 3px;
+}
+
+body.alto-contraste .parrafo-activo {
+  background-color: #fde047;
+  color: #000000;
+  border-left: 6px solid #ffffff;
+}

@@ -1,0 +1,340 @@
+* {
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+:root{
+--color-primary:#69C9DC;
+--color-secondary:#1010A5;
+--color-background:#69C9DC;
+--color-background-form:#ffffff;
+--color-text-primary:#000000;
+--color-text-secondary:#656565;
+--color-border:#B8E5ED;
+--color-button-text:#FFFFFF;
+--color-icon-google:#1010A5;
+--color-icon-facebook:#1010A5;
+--color-title:#F7FCFD;
+}
+
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+height: 100vh;
+background: linear-gradient(to right, #1010A5, #69C9DC);
+overflow:hidden;
+box-sizing: border-box;
+}
+
+.container{
+   display: grid;
+   grid-template-columns: 4.2fr 5fr 0.8fr;
+   align-items: center;
+   width: 57.25rem;
+   height: 31rem;
+}
+
+.forms-container {
+   height: 100%;
+   background-color: #FFFFFF;
+   overflow: hidden;
+}
+
+.forms{
+   transition: transform 0.5s ease;
+}
+
+.forms.active {
+   transform: translateY(-50%);
+}
+
+#sign-in, #sign-up {
+   height:31rem;
+}
+
+#sign-in {
+   overflow: hidden;
+}
+
+#sign-up {
+   overflow-y:auto;
+   overflow-x:hidden;
+}
+
+form{
+   padding:1.8rem;
+}
+
+form p{
+   font-size: 0.85rem;
+   font-weight: 500;
+   color: #656565;
+   margin-top: 0.3rem;
+   margin-bottom: 1.8rem;
+}
+
+form p a{
+   color: #1010A5;
+   font-weight: 700;
+}
+
+.input-container {
+   display: flex;
+   flex-direction: column;
+   gap: 0.5rem;
+   margin-bottom: 1.2rem;
+}
+
+.input-container input {
+   padding: 0.7rem;
+   border: 2px solid #B8E5ED;
+   border-radius: 0.4rem;
+   outline:none;
+}
+
+.input-container input:focus {
+   border-color: #69C9DC;
+   box-shadow: 0 0 0 2px #EAF8FB;
+}
+
+.input-container label,
+.input-container a {
+   font-size: 0.8rem;
+   font-weight: 600;
+}
+
+.input-container a {
+   color: #1010A5;
+}
+
+.input-container .forget {
+   display: flex;
+   justify-content: space-between;
+}
+
+.Recuerdame {
+   display: flex;
+   gap: 0.3rem;
+   margin-bottom: 1.7rem;
+}
+
+.Recuerdame label {
+   font-size: 0.8rem;
+   font-weight: 500;
+   color: #656565;
+}
+
+form button {
+   width: 100%;
+   padding: 0.9rem 0;
+   background: linear-gradient(to right, #1010A5, #2525C5);
+   color: #FFFFFF;
+   font-weight: 500;
+   border: none;
+   border-radius:0.5rem;
+   margin-bottom: 0.3rem;
+   cursor: pointer;
+   transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+   background: linear-gradient(to right, #08087D, #1010A5);
+}
+
+form .btn-register {
+   margin-top:1.5rem;
+}
+
+.line-width-text {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #656565;
+   font-size: 0.8rem;
+   margin-top: 1rem;
+   margin-bottom: 1.3rem;
+}
+
+.line-width-text::before,
+.line-width-text::after{
+   content: "";
+   flex: 1;
+   border-bottom: 1px solid #B8E5ED;
+   margin: 0 0.6rem;
+}
+
+.other-login{
+   display: flex;
+   justify-content: center;
+   gap: 1rem;
+}
+
+.other-login a{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 0.65rem;
+   font-weight: 700;
+   padding: 0.6rem 1.5rem;
+   gap: 0.5rem;
+   border-radius: 0.4rem;
+   text-decoration: none;
+}
+
+.other-login img{
+   width: 1rem;
+}
+
+.other-login .google {
+   border: 1px solid #B8E5ED;
+   color: #000000;
+   cursor: pointer;
+}
+
+.other-login .facebook {
+   border: 1px solid #B8E5ED;
+   color: #000000;
+   cursor: pointer;
+}
+
+.banner{
+   height: 115%;
+   padding: 5rem 2rem 0 2rem;
+   position: relative;
+   overflow: hidden;
+   background: linear-gradient(145deg, #69C9DC, #2525C5 55%, #69C9DC);
+}
+
+.banner h1 {
+   color: #FFFFFF;
+   font-size: 3rem;
+   line-height: 0.9;
+}
+
+.banner h1 span{
+   display: block;
+   font-weight: 500;
+}
+
+.banner p{
+   color: #FFFFFF;
+   font-size:1.7rem;
+   margin-top: 0.5rem;
+}
+
+.banner img {
+   position: absolute;
+   bottom: 2.5rem;
+   left: 50%;
+   transform: translateX(-50%);
+   width: 80%;
+   object-fit: contain;
+   z-index: 2;
+}
+
+.shape{
+   background-color: #69C9DC;
+   border-radius:50%;
+   opacity: 0.22;
+   position: absolute;
+   display: none;
+}
+
+.shape1{
+   height: 12.5rem;
+   width: 12.5rem;
+   left: 20rem;
+   top: 1.25rem;
+   display: none;
+}
+
+.shape2{
+   width: 28rem;
+   height: 28rem;
+   bottom: -10rem;
+   right: -10rem;
+   background-color: #8DD8E5;
+   display: none;
+}
+
+.shape3{
+   width: 18rem;
+   height: 15rem;
+   left: -10rem;
+   top: 10.5rem;
+   background-color: #69C9DC;
+   display: none;
+}
+
+.sidebar {
+   background-color: #F7FCFD;
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+   position: relative;
+   user-select: none;
+}
+
+.sidebar::after{
+   content:"";
+   background-color: #1010A5;
+   height: 50%;
+   width: 0.3rem;
+   position:absolute;
+   right:0;
+   top: 0;
+   transition: top 0.5s ease;
+}
+
+.sidebar.active::after{
+   top: 50%;
+}
+
+.sidebar .sign{
+   width: 100%;
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 0.4rem;
+   cursor: pointer;
+}
+
+.sidebar img{
+   width: 2.5rem;
+}
+
+.sidebar span {
+   color: #1010A5;
+   font-size: 0.8rem;
+}
+
+@keyframes slideIn{
+   from {
+      opacity:0;
+      transform: translateX(-100%);
+   }
+   to {
+      opacity:1;
+      transform:translateX(0);
+   }
+}
+
+@keyframes brounce-up{
+   0% { transform: translateY(0);}
+   20% { transform: translateY(-7px);}
+   40% { transform: translateY(2px);}
+   60% { transform: translateY(0);}
+}
+
+@keyframes brounce-down{
+   0% { transform: translateY(0);}
+   20% { transform: translateY(-7px);}
+   40% { transform: translateY(2px);}
+   60% { transform: translateY(0);}
+}

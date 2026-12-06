@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docentes | CAIDVA</title>
+    <link rel="stylesheet" href="../2-css/docentes.css">
+</head>
+<body>
+    <header class="navbar">
+       <a href="../1-fronted/panel-admin.html" class="brand">CAIDVA | Administración</a>
+        <nav>
+            <a href="../1-fronted/publicar-libro.html">Publicar</a>
+            <a href="../1-fronted/gestion-libros.html">Gestionar libros</a>
+            <a class="active" href="../1-fronted/docentes.html">Docentes</a>
+            <a href="../1-fronted/categorias.html">Categorías</a>
+        </nav>
+        <a class="logout" href="../4-backend/cerrar_sesion_administrador.php">Salir</a>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">BIBLIOTECA VIRTUAL</p>
+            <h1>Docentes registrados</h1>
+            <p>Consulta las cuentas de los docentes que forman parte de CAIDVA.</p>
+        </section>
+
+        <section class="panel">
+            <div class="search-box">
+                <label for="buscar-docente">Buscar docente</label>
+                <input type="search" id="buscar-docente"
+                    placeholder="Buscar por nombre o correo...">
+            </div>
+
+            <p class="result-count" id="resultado-docentes" aria-live="polite">
+                No hay docentes cargados.
+            </p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre completo</th>
+                            <th>Correo electrónico</th>
+                            <th>Usuario</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-docentes">
+                        <tr>
+                            <td colspan="4" class="empty">
+                                No hay docentes para mostrar.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="privacy-note">
+                Esta sección es únicamente de consulta. Los docentes se registran
+                desde el formulario de registro existente.
+            </p>
+        </section>
+    </main>
+
+    <script src="../3-js/docentes.js"></script>
+</body>
+</html>

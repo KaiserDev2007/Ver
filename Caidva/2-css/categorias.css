@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #EAF8FB;
+    color: #17213B;
+    min-height: 100vh;
+}
+
+.navbar {
+    min-height: 75px;
+    background: #1010A5;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a,
+.logout {
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    background: #69C9DC;
+    color: #1010A5;
+}
+
+.logout {
+    border: 1px solid white;
+}
+
+.container {
+    width: min(1000px, 92%);
+    margin: 40px auto;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #1010A5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+.page-heading p:last-child {
+    color: #64748B;
+}
+
+.panel {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 22px #1010A510;
+}
+
+.category-form {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.category-form h2,
+.category-section h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+#form-categoria {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label,
+.category-section label {
+    font-weight: 800;
+}
+
+.field input,
+.category-section input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CBD5E1;
+    border-radius: 9px;
+    font: inherit;
+}
+
+.field input:focus,
+.category-section input:focus {
+    outline: 2px solid #69C9DC;
+    border-color: #1010A5;
+}
+
+.btn-primary {
+    padding: 13px 20px;
+    background: #1010A5;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #08087B;
+}
+
+#mensaje-categoria {
+    margin-top: 14px;
+    font-weight: 700;
+}
+
+.category-section {
+    padding-top: 30px;
+}
+
+.category-section label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.category-section input {
+    margin-bottom: 18px;
+}
+
+#resultado-categorias {
+    color: #64748B;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#lista-categorias {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.category-item {
+    background: #EAF8FB;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #69C9DC;
+    font-weight: 800;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 25px;
+    color: #64748B;
+    list-style: none;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #form-categoria {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #lista-categorias {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+}
+/* Información de cada categoría */
+.category-info {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.category-info strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.category-info p {
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Organización de cada elemento */
+.category-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Botones de editar y eliminar */
+.category-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.category-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background: #DCEBFF;
+    color: #174EA6;
+}
+
+.btn-edit:hover {
+    background: #C5DCFA;
+}
+
+.btn-delete {
+    background: #FEE4E2;
+    color: #B42318;
+}
+
+.btn-delete:hover {
+    background: #FECDCA;
+}
+
+.category-actions button:focus-visible {
+    outline: 3px solid #1010A5;
+    outline-offset: 3px;
+}

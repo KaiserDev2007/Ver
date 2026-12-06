@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CAIDVA - Biblioteca Virtual</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../2-css/biblioteca.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+
+        <div class="nav-left">
+
+            <div id="logo">
+                <img
+                    src="./imagen/logobiblio.png"
+                    alt="Logotipo de CAIDVA"
+                    class="logo"
+                >
+            </div>
+
+            <span class="nav-description">
+                Biblioteca virtual accesible
+            </span>
+
+        </div>
+
+        <div class="nav-right">
+
+            <!-- PERFIL -->
+            <button
+                class="profile-button"
+                id="profile-button"
+                type="button"
+                aria-label="Abrir menú de perfil"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="profile-menu"
+            >
+
+                <span class="profile-text" id="nombre-usuario">
+                    Perfil
+                </span>
+
+                <div class="profile-avatar" aria-hidden="true">
+
+                    <i
+                        class="fa fa-user"
+                        id="icono-perfil"
+                        aria-hidden="true"
+                    ></i>
+
+                    <img
+                        src=""
+                        id="imagen-perfil"
+                        class="profile-photo"
+                        alt=""
+                        hidden
+                    >
+
+                </div>
+
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+
+            </button>
+
+            <!-- OPCIONES DEL PERFIL -->
+            <div
+                class="profile-menu"
+                id="profile-menu"
+                role="group"
+                aria-label="Opciones del perfil"
+                hidden
+            >
+
+                <a
+                    href="./configuracion.html"
+                    aria-label="Abrir ajustes de perfil y accesibilidad"
+                >
+                    <i class="fa fa-gear" aria-hidden="true"></i>
+                    Ajustes
+                </a>
+
+                <hr aria-hidden="true">
+
+                <button
+                    type="button"
+                    id="btn-cerrar-sesion"
+                    aria-label="Cerrar sesión de tu cuenta"
+                >
+                    <i class="fa fa-right-from-bracket" aria-hidden="true"></i>
+                    Cerrar sesión
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="library-container">
+
+        <!-- PRESENTACIÓN -->
+        <section
+            class="library-heading"
+            aria-labelledby="titulo-biblioteca"
+        >
+
+            <div>
+
+                <span class="section-label">
+                    ESPACIO EDUCATIVO DIGITAL
+                </span>
+
+                <h1 id="titulo-biblioteca">
+                    Biblioteca virtual
+                </h1>
+
+                <p>
+                    Explora, consulta y accede a los recursos
+                    educativos disponibles en CAIDVA.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BÚSQUEDA -->
+        <section
+            class="search-section"
+            aria-labelledby="titulo-busqueda"
+        >
+
+            <h2 id="titulo-busqueda" class="search-label">
+                ¿Qué recurso educativo estás buscando?
+            </h2>
+
+            <div class="search-box">
+
+                <i class="fa fa-search" aria-hidden="true"></i>
+
+                <input
+                    type="search"
+                    id="buscador"
+                    name="busqueda"
+                    placeholder="Buscar por título, autor o formato..."
+                    autocomplete="off"
+                    aria-label="Buscar recursos educativos por título, autor o formato"
+                >
+
+                <button
+                    type="button"
+                    id="limpiar-busqueda"
+                    aria-label="Limpiar el campo de búsqueda"
+                >
+
+                    <i class="fa fa-times" aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO -->
+        <section
+            class="catalog-section"
+            aria-labelledby="titulo-catalogo"
+        >
+
+            <div class="catalog-header">
+
+                <div>
+
+                    <h2 id="titulo-catalogo">
+                        Catálogo de recursos
+                    </h2>
+
+                    <p>
+                        Consulta los materiales disponibles en la biblioteca.
+                    </p>
+
+                </div>
+
+                <div
+                    class="results-count"
+                    id="contador-libros"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                >
+                    Cargando recursos...
+                </div>
+
+            </div>
+
+
+            <div class="catalog-layout">
+
+                <!-- FILTROS -->
+                <aside
+                    class="filters"
+                    aria-labelledby="titulo-filtros"
+                >
+
+                    <div class="filter-heading">
+
+                        <h3 id="titulo-filtros">
+
+                            <i class="fa fa-filter" aria-hidden="true"></i>
+
+                            Filtros
+
+                        </h3>
+
+                        <button
+                            type="button"
+                            id="limpiar-filtros"
+                            aria-label="Limpiar todos los filtros seleccionados"
+                        >
+                            Limpiar
+                        </button>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label for="filtro-formato">
+                            Formato del documento
+                        </label>
+
+                        <select id="filtro-formato" name="formato">
+
+                            <option value="">Todos los formatos</option>
+                            <option value="pdf">PDF</option>
+                            <option value="txt">TXT</option>
+                            <option value="docx">DOCX</option>
+                            <option value="epub">EPUB</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+                        <label for="filtro-categoria">
+                            Categoría o materia
+                        </label>
+
+                        <select id="filtro-categoria" name="categoria">
+
+                            <option value="">Todas las categorías</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-note">
+
+                        <i class="fa fa-circle-info" aria-hidden="true"></i>
+
+                        <p>
+                            Los recursos que aparecen aquí han sido
+                            incorporados a la biblioteca.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- RESULTADOS -->
+                <div
+                    class="results-container"
+                    role="region"
+                    aria-label="Resultados de la biblioteca"
+                >
+
+                    <div class="results-toolbar">
+
+                        <span>Recursos educativos disponibles</span>
+
+                        <div class="sort-box">
+
+                            <label for="ordenar">
+                                Ordenar:
+                            </label>
+
+                            <select id="ordenar" name="orden">
+
+                                <option value="az">Título A-Z</option>
+                                <option value="za">Título Z-A</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LIBROS CARGADOS POR JAVASCRIPT -->
+                    <div
+                        id="book-grid"
+                        class="book-list"
+                        role="region"
+                        aria-label="Lista de libros disponibles"
+                        aria-live="polite"
+                        aria-busy="true"
+                    >
+
+                        <p class="loading-message" role="status">
+                            Cargando biblioteca...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="../3-js/biblioteca.js"></script>
+
+</body>
+</html>

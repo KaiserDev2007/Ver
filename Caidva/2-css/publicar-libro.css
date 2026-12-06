@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #EAF8FB;
+    color: #17213B;
+    min-height: 100vh;
+}
+
+.navbar {
+    min-height: 75px;
+    background: #1010A5;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a,
+.logout {
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    background: #69C9DC;
+    color: #1010A5;
+}
+
+.logout {
+    border: 1px solid white;
+}
+
+.container {
+    width: min(1050px, 92%);
+    margin: 40px auto;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #1010A5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+.page-heading p:last-child {
+    color: #64748B;
+}
+
+.panel {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 22px #1010A510;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    font-weight: 800;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CBD5E1;
+    border-radius: 9px;
+    font: inherit;
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #1010A5;
+    box-shadow: 0 0 0 3px #1010A51A;
+}
+
+.field small,
+#nombre-archivo {
+    color: #64748B;
+}
+
+#preview-portada {
+    display: none;
+    width: 140px;
+    max-height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #1010A5;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #08087B;
+}
+
+.btn-secondary {
+    background: #E2E8F0;
+    color: #17213B;
+}
+
+#mensaje-publicar {
+    margin-top: 18px;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-heading h1 {
+        font-size: 26px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}

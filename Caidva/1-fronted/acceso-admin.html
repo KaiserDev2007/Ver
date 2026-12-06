@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CAIDVA | Acceso Administrador</title>
+
+    <link rel="stylesheet" href="../2-css/acceso-admin.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+
+            <img src="../1-fronted/imagen/logobiblio.png"
+                 alt="Logo de CAIDVA"
+                 class="logo">
+
+            <h1>Acceso Administrativo</h1>
+
+            <p>
+                Ingresa la contraseña maestra para continuar.
+            </p>
+
+        </header>
+
+        <section class="tarjeta-login">
+
+            <div class="icono">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <h2>Bienvenido, administrador</h2>
+
+            <p class="texto">
+                Introduce tu contraseña para acceder al panel administrativo.
+            </p>
+
+            <form action="../4-backend/acceso_administrador.php" method="POST">
+
+                <label for="password">Contraseña maestra</label>
+
+                <div class="campo-password">
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Ingresa tu contraseña"
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <button type="submit">
+                    Ingresar
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <a href="../1-fronted/index.html" class="volver">
+                <i class="fa-solid fa-arrow-left"></i>
+                Volver al inicio
+            </a>
+
+        </section>
+
+        <footer>
+            CAIDVA | Biblioteca Virtual
+        </footer>
+
+    </main>
+<script src="../3-js/acceso-admin.js?v=2"></script>
+</body>
+</html>

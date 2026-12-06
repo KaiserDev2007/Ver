@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lectura accesible — KNOVA</title>
+
+  <!-- Estilos base y accesibilidad -->
+  <link rel="stylesheet" href="../2-css/lectura.css" />
+  
+</head>
+<body>
+  <!-- Enlace rápido para saltar directo al contenido principal con teclado -->
+  <a href="#contenido-lectura" class="skip-link">Saltar al contenido de lectura</a>
+
+  <header role="banner">
+    <h1>Módulo de Lectura</h1>
+    <nav aria-label="Navegación principal">
+      <a href="../1-fronted/biblioteca.html">Biblioteca</a>
+      <a href="../1-fronted/configuracion.html">Configuración</a>
+    </nav>
+  </header>
+
+  <main id="contenido-lectura" tabindex="-1">
+    <!-- Controles de lectura, párrafos y comandos de voz -->
+    <section aria-label="Controles de lectura y voz">
+      <button type="button" id="btn-leer">Leer</button>
+      <button type="button" id="btn-pausar">Pausar</button>
+      <button type="button" id="btn-detener">Detener</button>
+      <button type="button" id="btn-anterior">Párrafo anterior</button>
+      <button type="button" id="btn-siguiente">Siguiente párrafo</button>
+      <button type="button" id="btn-voz" aria-pressed="false">Comandos de voz</button>
+    </section>
+
+    <!-- Región viva para avisos a lectores de pantalla y estado de comandos -->
+    <div id="estado-accesibilidad" role="status" aria-live="polite"></div>
+
+    <!-- Área donde se carga el título y los párrafos del material educativo -->
+    <article id="contenedor-texto" aria-label="Texto del material">
+      <h2 id="titulo-material">Material de prueba</h2>
+      <div id="cuerpo-lectura">
+        <p>Primer párrafo de ejemplo para probar la lectura en voz alta y el avance por párrafos.</p>
+        <p>Segundo párrafo de ejemplo para verificar el resaltado visual y los comandos de voz.</p>
+      </div>
+    </article>
+  </main>
+
+  <!-- Scripts en orden: lectura primero, comandos de voz después -->
+  <script src="../3-js/lectura.js"></script>
+<script src="../3-js/voz.js"></script>
+<script src="../3-js/libros.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar libros | CAIDVA</title>
+    <link rel="stylesheet" href="../2-css/publicar-libro.css">
+</head>
+<body>
+    <header class="navbar">
+    
+           <a href="../1-fronted/panel-admin.html" class="brand">CAIDVA | Administración</a>
+        <nav>
+            <a class="active" href="../1-fronted/7-publicar-libro.html">Publicar</a>
+            <a href="../1-fronted/gestion-libros.html">Gestionar libros</a>
+            <a href="../1-fronted/docentes.html">Docentes</a>
+            <a href="../1-fronted/categorias.html">Categorías</a>
+        </nav>
+        <a class="logout" href="../4-backend/cerrar_sesion_administrador.php">Salir</a>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">BIBLIOTECA VIRTUAL</p>
+            <h1>Publicar un libro</h1>
+            <p>Incorpora nuevos recursos educativos a la biblioteca de CAIDVA.</p>
+        </section>
+
+        <section class="panel">
+            <form id="form-publicar-libro" enctype="multipart/form-data">
+                <div class="form-grid">
+                    <div class="field full">
+                        <label for="titulo">Título del libro</label>
+                        <input type="text" id="titulo" name="titulo" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="autor">Autor</label>
+                        <input type="text" id="autor" name="autor" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="id_categoria">Categoría</label>
+                        <select id="id_categoria" name="id_categoria" required>
+                            <option value="">Selecciona una categoría</option>
+                            <option value="1">Matemáticas</option>
+                            <option value="2">Lengua y Literatura</option>
+                            <option value="3">Ciencias</option>
+                            <option value="4">Historia</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="descripcion">Descripción del libro</label>
+                        <textarea id="descripcion" name="descripcion" rows="4"
+                            placeholder="Escribe una breve descripción..."></textarea>
+                    </div>
+
+                    <div class="field">
+                        <label for="portada">Imagen de portada</label>
+                        <input type="file" id="portada" name="portada"
+                            accept=".jpg,.jpeg,.png,.webp" required>
+                        <small>Formatos permitidos: JPG, PNG y WEBP.</small>
+                        <img id="preview-portada" alt="Vista previa de portada">
+                    </div>
+
+                    <div class="field">
+                        <label for="archivo">Archivo del libro</label>
+                        <input type="file" id="archivo" name="archivo"
+                        accept=".pdf,.txt,.docx,.epub" required>
+                        <small>Formatos permitidos: PDF, TXT, DOCX y EPUB.</small>
+                        <p id="nombre-archivo">Ningún archivo seleccionado.</p>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button type="reset" class="btn-secondary">Limpiar</button>
+                    <button type="submit" class="btn-primary">Publicar libro</button>
+                </div>
+
+                <p id="mensaje-publicar" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="../3-js/publicar-libro.js"></script>
+</body>
+</html>

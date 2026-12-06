@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #EAF8FB, #8DD8E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 155px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.encabezado h1 {
+    color: #1010A5;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.encabezado p {
+    color: #425B78;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* TARJETA */
+
+.tarjeta-login {
+    background: #FFFFFF;
+    padding: 38px 35px;
+    border-radius: 22px;
+    border: 2px solid #8DD8E5;
+    box-shadow: 0 12px 35px rgba(16, 16, 165, 0.12);
+}
+
+.icono {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #1010A5, #1717B8);
+    color: #FFFFFF;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 0 auto 20px;
+}
+
+.tarjeta-login h2 {
+    color: #1010A5;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.texto {
+    color: #657B90;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* FORMULARIO */
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: #1010A5;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.campo-password input {
+    width: 100%;
+    height: 50px;
+    border: 2px solid #8DD8E5;
+    border-radius: 11px;
+    padding: 0 15px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    color: #1010A5;
+}
+
+.campo-password input:focus {
+    border-color: #1717B8;
+    box-shadow: 0 0 0 3px rgba(105, 201, 220, 0.25);
+}
+
+.campo-password input::placeholder {
+    color: #9AAAB8;
+}
+
+/* BOTÓN */
+
+button {
+    width: 100%;
+    height: 50px;
+    margin-top: 23px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #1010A5, #1717B8);
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #69C9DC;
+    color: #1010A5;
+}
+
+button i {
+    margin-left: 9px;
+}
+
+/* VOLVER */
+
+.volver {
+    display: inline-block;
+    margin-top: 25px;
+    color: #1717B8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.volver:hover {
+    color: #69C9DC;
+}
+
+/* FOOTER */
+
+footer {
+    color: #425B78;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .tarjeta-login {
+        padding: 30px 22px;
+    }
+
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .logo {
+        width: 135px;
+        height: 95px;
+    }
+}
